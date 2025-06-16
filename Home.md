@@ -35,6 +35,9 @@ To generate an invite link, visit the `Installation` tab on the sidebar.
 
 Now, we'll actually configure AuthBot.
 
+> [!IMPORTANT]
+> Rename `config.example.py` to `config.py`.
+
 1. Visit the `config.py` file. Each setting is marked with comments explaining each setting.
 
 The context variables are listed here To use them, prefix the variable name with a dollar sign, example: `$MENTION` or `$BOT_NAME`:
